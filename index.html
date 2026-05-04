@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Fashion Brand</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">LUXE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">New Collection 2026</p>
+            <h1 class="hero-title">Wear Your <br><span>Confidence</span></h1>
+            <p class="hero-desc">Discover timeless fashion that defines your style. 
+            Luxury meets comfort in every piece.</p>
+            <div class="hero-buttons">
+                <a href="#collection" class="btn-primary">Shop Now</a>
+                <a href="#about" class="btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-img-placeholder">
+                <i class="fas fa-person-dress"></i>
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="marquee-strip">
+        <div class="marquee-content">
+            <span>NEW ARRIVALS</span><span>✦</span>
+            <span>FREE SHIPPING ABOVE ₹999</span><span>✦</span>
+            <span>SUMMER COLLECTION 2026</span><span>✦</span>
+            <span>EXCLUSIVE MEMBERS DISCOUNT</span><span>✦</span>
+            <span>NEW ARRIVALS</span><span>✦</span>
+            <span>FREE SHIPPING ABOVE ₹999</span><span>✦</span>
+            <span>SUMMER COLLECTION 2026</span><span>✦</span>
+            <span>EXCLUSIVE MEMBERS DISCOUNT</span><span>✦</span>
+        </div>
+    </div>
+
+    
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <p class="section-sub">Explore</p>
+            <h2 class="section-title">Our Collection</h2>
+        </div>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-img">
+                    <i class="fas fa-shirt"></i>
+                    <div class="card-overlay">
+                        <button class="add-to-bag">Add to Bag</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Classic White Shirt</h3>
+                    <p>Essentials</p>
+                    <span>₹1,299</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img pink">
+                    <i class="fas fa-person-dress"></i>
+                    <div class="card-overlay">
+                        <button class="add-to-bag">Add to Bag</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Summer Floral Dress</h3>
+                    <p>Summer 2026</p>
+                    <span>₹2,499</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img dark">
+                    <i class="fas fa-vest"></i>
+                    <div class="card-overlay">
+                        <button class="add-to-bag">Add to Bag</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Premium Blazer</h3>
+                    <p>Formals</p>
+                    <span>₹3,999</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img beige">
+                    <i class="fas fa-hat-cowboy"></i>
+                    <div class="card-overlay">
+                        <button class="add-to-bag">Add to Bag</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Boho Sun Hat</h3>
+                    <p>Accessories</p>
+                    <span>₹799</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <div class="about-text">
+            <p class="section-sub">Our Story</p>
+            <h2>Fashion That <span>Speaks</span></h2>
+            <p>LUXE was born from a passion for timeless elegance and modern style. 
+            We believe every person deserves to feel confident and beautiful in what they wear.</p>
+            <p>From premium fabrics to sustainable production — every detail matters to us.</p>
+            <a href="#contact" class="btn-primary">Get In Touch</a>
+        </div>
+        <div class="about-stats">
+            <div class="stat">
+                <h3>500+</h3>
+                <p>Styles Available</p>
+            </div>
+            <div class="stat">
+                <h3>50K+</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat">
+                <h3>10+</h3>
+                <p>Cities Delivered</p>
+            </div>
+            <div class="stat">
+                <h3>4.9★</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <p class="section-sub">Reach Us</p>
+            <h2 class="section-title">Contact Us</h2>
+        </div>
+        <div class="contact-box">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <textarea placeholder="Your Message"></textarea>
+            <button class="btn-primary">Send Message</button>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2>LUXE</h2>
+                <p>Wear your confidence, every day.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#collection">Collection</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-pinterest"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LUXE Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
